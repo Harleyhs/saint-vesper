@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#f5e8d7"/><stop offset=".22" stop-color="#9e8f84"/>
+      <stop offset=".43" stop-color="#e4d4c1"/><stop offset=".65" stop-color="#776a63"/>
+      <stop offset=".83" stop-color="#d7c6b3"/><stop offset="1" stop-color="#9c897b"/>
+    </linearGradient>
+    <g id="side">
+      <path d="M63 78C42 66 28 43 22 17 18 48 24 77 48 96L61 103 69 92Z" fill="url(#metal)" stroke="#b5a392" stroke-width="1.4"/>
+      <path d="M26 35C30 59 41 78 58 90M32 49C38 68 46 77 58 84" stroke="#66594f" stroke-width="1.3"/>
+      <path d="M53 105C40 110 34 122 35 137 40 129 46 125 54 123L63 118Z" fill="url(#metal)"/>
+      <path d="M61 147C43 155 34 173 32 198 43 178 57 169 73 164Z" fill="url(#metal)" stroke="#a69585"/>
+      <path d="M39 185C46 171 56 164 66 159" stroke="#66594f"/>
+      <path d="M57 91 45 86 51 98 59 102M56 140 43 146 55 149" stroke="url(#metal)" stroke-width="3"/>
+    </g>
+  </defs>
+  <use href="#side"/><use href="#side" transform="translate(200 0) scale(-1 1)"/>
+  <path d="M100 66C77 66 56 84 54 111 52 138 72 163 100 166 128 163 148 138 146 111 144 84 123 66 100 66Z" fill="#211c1b" stroke="url(#metal)" stroke-width="7"/>
+  <path d="M100 74C77 74 63 91 62 112 61 134 78 153 100 157 122 153 139 134 138 112 137 91 123 74 100 74Z" stroke="url(#metal)" stroke-width="1.5"/>
+  <path d="M67 95C82 92 91 101 100 112 110 125 120 132 134 129L127 140C113 141 103 133 94 122 85 110 76 105 65 108Z" fill="url(#metal)" stroke="#77685c"/>
+  <path d="M133 95C118 92 109 101 100 112 90 125 80 132 66 129L73 140C87 141 97 133 106 122 115 110 124 105 135 108Z" fill="url(#metal)" stroke="#77685c"/>
+  <path d="m100 78 4 13 8 5-8 4-2 13-2 5-2-5-2-13-8-4 8-5z" fill="url(#metal)" stroke="#65574f"/>
+  <path d="m100 137 5 10-5 11-5-11z" fill="url(#metal)"/>
+  <path d="M89 65V45q11-7 22 0v20M94 61V47q6-3 12 0v14" stroke="url(#metal)" stroke-width="3"/>
+  <path d="m100 26 4 7-4 7-4-7z" fill="url(#metal)"/>
+  <g fill="#e9d8c3" opacity=".8">
+    <circle cx="74" cy="81" r="1.5"/><circle cx="63" cy="94" r="1.3"/><circle cx="58" cy="112" r="1.5"/>
+    <circle cx="62" cy="132" r="1.4"/><circle cx="73" cy="149" r="1.5"/><circle cx="88" cy="160" r="1.4"/>
+    <circle cx="126" cy="81" r="1.5"/><circle cx="137" cy="94" r="1.3"/><circle cx="142" cy="112" r="1.5"/>
+    <circle cx="138" cy="132" r="1.4"/><circle cx="127" cy="149" r="1.5"/><circle cx="112" cy="160" r="1.4"/>
+  </g>
+</svg>

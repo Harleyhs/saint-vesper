@@ -1,0 +1,220 @@
+body{background-color: black;
+  font-family: 'Pirata One', cursive;
+margin: 0;}
+
+  h1{color:white;
+font-weight: 700;
+font-size: 50px;
+text-align: center;
+font-family: 'Pirata One', cursive;}
+
+h2{color:white;
+font-weight: 700;
+font-size: 30px;
+font-family: 'Pirata One', cursive;}
+
+a{text-decoration: none;}
+
+p{color:white;
+font-size: 20px;
+font-family: 'Pirata One', cursive;
+font-weight: 300;}
+
+.price {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.product-grid{display: grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap: 30px;
+margin-top: 30px;
+padding: 0 20px;}
+
+.product-grid img{width: 100%;
+    height: 400px;
+    object-fit: contain;
+height: auto;}
+
+@media (max-width: 600px) {
+    .product-grid {
+        grid-template-columns:repeat(2, 1fr);
+        gap: 10px;
+        height: 250px;
+    }
+}
+
+.product-grid img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+}
+
+.home-button{border: 1px solid white;
+background-color: black;
+color: white;
+padding: 10px 20px;
+font-size: 20px;
+text-align:20px auto;
+display: block;
+border-radius: 7px;
+position: absolute;
+bottom: 20px;
+left: 50%;
+transform: translateX(-50%);}
+
+.home-button:hover{background-color: gray;
+color: black;}
+
+header{background-color: black;
+position: sticky;
+top: 0;
+z-index: 100;
+font-size: 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30px;
+box-sizing: border-box;
+border-bottom: 1px solid #333;
+margin:0;
+  width: 100%;}
+
+header button{font-size: 28px;
+ background: transparent;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  padding: 8px}
+
+.header-title{font-family: 'Pirata One', cursive;
+    font-size: 38px;
+    color: white;
+    margin: 0;
+  letter-spacing: 2px;}
+
+header button:hover {
+color: gray;}
+
+
+.side-panel {
+    position: fixed;
+    top: 0;
+    left: -350px;
+    width: 300px;
+    height: 100vh;
+    background-color: black;
+    z-index: 200;
+    padding: 30px;
+    box-sizing: border-box;
+    transition: left 0.3s ease;
+  border-right: 1px solid #333;}
+
+.side-panel.open {
+    left: 0;}
+
+ .side-panel a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    margin: 25px 0;
+    font-family: Arial, sans-serif;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 150;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.menu-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#close-menu {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+}
+
+.side-panel h2 {
+    color: white;
+    font-family: 'Pirata One', cursive;
+    font-size: 32px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.side-panel a:hover {
+    color: #999;
+    padding-left: 8px;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+}
+
+.product-grid h2 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.product-grid img {
+    transition: transform 0.3s ease;
+}
+
+.product-grid img:hover {
+    transform: scale(1.03);
+}
+
+.product-grid > a {
+    display: block;
+    padding: 10px;
+}
+
+.product-grid h2 {
+    transition: color 0.3s ease;
+}
+
+.product-grid a:hover h2 {
+    color: #999;
+}
+
+header a.bag-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+header > button,
+header > a.bag-link {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    box-sizing: border-box;
+}

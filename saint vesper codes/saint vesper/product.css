@@ -1,0 +1,207 @@
+body {
+    background-color: black;
+    color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;}
+
+   header{background-color: black;
+position: sticky;
+top: 0;
+z-index: 100;
+font-size: 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30px;
+box-sizing: border-box;
+border-bottom: 1px solid #333;
+margin:0;
+  width: 100%;}
+
+header button{font-size: 28px;
+ background: transparent;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  padding: 8px}
+
+.header-title{font-family: 'Pirata One', cursive;
+    font-size: 38px;
+    color: white;
+    margin: 0;
+  letter-spacing: 2px;}
+
+header button:hover {
+color: gray;}
+
+header button svg {
+    display: block;
+    width: 30px;
+    height: 30px;}
+
+.side-panel {
+    position: fixed;
+    top: 0;
+    left: -350px;
+    width: 300px;
+    height: 100vh;
+    background-color: black;
+    z-index: 200;
+    padding: 30px;
+    box-sizing: border-box;
+    transition: left 0.3s ease;
+  border-right: 1px solid #333;}
+
+.side-panel.open {
+    left: 0;}
+
+ .side-panel a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    margin: 25px 0;
+    font-family: Arial, sans-serif;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 150;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.menu-overlay.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#close-menu {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+}
+
+.side-panel h2 {
+    color: white;
+    font-family: 'Pirata One', cursive;
+    font-size: 32px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.side-panel a:hover {
+    color: #999;
+    padding-left: 8px;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+}
+
+main {
+    text-align: center;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 30px;
+}
+
+main img {
+    display: block;
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    margin: 30px auto;
+}
+
+main h1 {
+    font-family: 'Pirata One', cursive;
+    font-size: 42px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: white;
+    margin: 15px 0;
+}
+
+label {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+select {
+    background-color: black;
+    color: white;
+    border: 1px solid #555;
+    font-size: 20px;
+    text-align: left;
+    min-width: 150px;
+}
+
+select:hover {
+    border-color: white;
+}
+
+select:focus {
+    outline: none;
+    border-color: white;
+}
+
+.product-description {
+    max-width: 600px;
+    margin: 40px auto;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ccc;
+}
+
+.product-price {
+    font-size: 23px;
+    font-weight: 600;
+    color: white;
+    margin: 15px 0 25px;
+}
+
+main img {
+    transition: transform 0.3s ease;
+}
+
+main img:hover {
+    transform: scale(1.02);
+}
+
+.add-to-bag {
+    display: block;
+    margin: 25px auto;
+    padding: 14px 35px;
+    background-color: black;
+    color: white;
+    border: 1px solid #555;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.add-to-bag:hover {
+    background-color: #222;
+    border-color: #777;
+}
